@@ -6,5 +6,5 @@ Welcome to the RubberTranslator wiki!
 
 RubberTranslator的处理流程？
 
-[点击这里]([Dev: RubberTranslator](https://github.com/ravenxrz/RubberTranslator/wiki/Dev:-RubberTranslator))
+[点击这里]([https://github.com/ravenxrz/RubberTranslator/wiki/RubberTranslator%E5%A4%84%E7%90%86](https://github.com/ravenxrz/RubberTranslator/wiki/RubberTranslator源码说明))
 
