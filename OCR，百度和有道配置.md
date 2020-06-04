@@ -30,7 +30,7 @@
 
 填入到，RubberTranslator中即可：
 
-![image-20200516124622778](https://pic.downk.cc/item/5ed8487cc2a9a83be59768f4.png)
+![image-20200516124622778](https://pic.downk.cc/item/5ed84c6ac2a9a83be59b336d.jpg)
 
 ## 2. 百度翻译配置
 
@@ -62,11 +62,7 @@
 
 注册，登录：
 
-
-
 ![image-20200516125744654](https://pic.downk.cc/item/5ed848bbc2a9a83be597b06b.png)
-
-
 
 ![image-20200516125805841](https://pic.downk.cc/item/5ed848c2c2a9a83be597b67b.png)
 
